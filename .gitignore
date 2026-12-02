@@ -1,0 +1,16 @@
+# Build outputs & generated packed art (rebuilt automatically by build.cmd)
+Lumi.exe
+art-packed/
+art.rsp
+tools/PackArt.exe
+*.pdb
+*.tmp
+
+# Local user state & editor files
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+Thumbs.db
+Desktop.ini
